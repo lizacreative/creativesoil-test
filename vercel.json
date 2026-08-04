@@ -1,0 +1,36 @@
+{
+  "rewrites": [
+    { "source": "/works/fatt", "destination": "/works/fatt/index.html" },
+    { "source": "/works/good-hemp", "destination": "/works/good-hemp/index.html" },
+    { "source": "/works/pure-health-supply-co", "destination": "/works/pure-health-supply-co/index.html" },
+    { "source": "/works/reclaim", "destination": "/works/reclaim/index.html" },
+    { "source": "/works/roam", "destination": "/works/roam/index.html" },
+    { "source": "/works", "destination": "/works/index.html" },
+    { "source": "/ideas/are-you-burning-cash-on-digital-ads", "destination": "/ideas/are-you-burning-cash-on-digital-ads/index.html" },
+    { "source": "/ideas/independent-shops-vs-big-chains", "destination": "/ideas/independent-shops-vs-big-chains/index.html" },
+    { "source": "/ideas/is-your-health-food-packaging", "destination": "/ideas/is-your-health-food-packaging/index.html" },
+    { "source": "/ideas/is-your-marketing-strategy-just-guesswork", "destination": "/ideas/is-your-marketing-strategy-just-guesswork/index.html" },
+    { "source": "/ideas/the-brutal-reason-your-wellness-drink", "destination": "/ideas/the-brutal-reason-your-wellness-drink/index.html" },
+    { "source": "/ideas/the-harrods-halo-effect", "destination": "/ideas/the-harrods-halo-effect/index.html" },
+    { "source": "/ideas/your-marketing-strategy-is-trapped", "destination": "/ideas/your-marketing-strategy-is-trapped/index.html" },
+    { "source": "/ideas", "destination": "/ideas/index.html" },
+    { "source": "/contact", "destination": "/contact/index.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms-conditions", "destination": "/terms-conditions/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
